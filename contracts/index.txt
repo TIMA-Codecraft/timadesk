@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1_e013z6sfgvx.js"
+3:I[25913,["$2"],"default"]
+4:I[90190,["$2"],"default"]
+5:"/_next/static/chunks/329i1_f_imo-q.js"
+6:I[36768,["$2","$5"],"default"]
+b:I[76751,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[76751,["$2"],"$e"]
+11:"MetadataBoundary"
+12:I[76751,["$2"],"$11"]
+14:I[72207,["$2"],"default",1]
+:HL["/_next/static/chunks/2jer2axatzvex.css","style"]
+:HL["/_next/static/media/660acf689794c992-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9f5be66613d9c872-s.p.27korwsf9c79u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/a036da9e181f7bda-s.p.17c61zbdzi3u-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+8:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","script","script-0",{"src":"/_next/static/chunks/0tl_r1gz7hts5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1fe2ym40wm-t1.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/112ae6nkbq-r1.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":{"n":"section","t":"oc","k":"contracts","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","contracts",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2jer2axatzvex.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1_e013z6sfgvx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"id","className":"QPYk1a_variable LUvlQG_variable hDKSZW_variable","children":[["$","head",null,{"children":["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://api.midtrans.com https://api.sandbox.midtrans.com; connect-src 'self' https://api.timacodecraft.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:"}]}],["$","body",null,{"className":"bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900 dark:bg-slate-950 dark:text-slate-100 dark:selection:bg-blue-900/50 dark:selection:text-blue-100","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2jer2axatzvex.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"i5B7EgDdYPsUfFNm3NO0l"}
+15:"/_next/static/chunks/0tl_r1gz7hts5.js"
+16:"/_next/static/chunks/1fe2ym40wm-t1.js"
+17:"/_next/static/chunks/112ae6nkbq-r1.js"
+18:I[13716,["$2","$15","$16","$17"],"default"]
+8:C
+a:["$","$L18",null,{"initialPathname":"/contracts"}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+13:[["$","title","0",{"children":"TimaDesk — Manajemen Kontrak, Milestone & Termin"}],["$","meta","1",{"name":"description","content":"Dashboard UI responsif untuk manajemen kontrak klien, tugas, milestone, pembayaran cicilan/termin, laporan progres real-time, dan notifikasi otomatis."}],["$","meta","2",{"name":"referrer","content":"no-referrer"}],["$","meta","3",{"property":"og:title","content":"TimaDesk — Manajemen Kontrak, Milestone & Termin"}],["$","meta","4",{"property":"og:description","content":"Dashboard UI responsif untuk manajemen kontrak klien, tugas, milestone, pembayaran cicilan/termin, laporan progres real-time, dan notifikasi otomatis."}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"TimaDesk — Manajemen Kontrak, Milestone & Termin"}],["$","meta","8",{"name":"twitter:description","content":"Dashboard UI responsif untuk manajemen kontrak klien, tugas, milestone, pembayaran cicilan/termin, laporan progres real-time, dan notifikasi otomatis."}]]
